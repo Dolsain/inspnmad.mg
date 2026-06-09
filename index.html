@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In.S.P.N. Mad - Accueil | Excellence – Discipline – Réussite</title>
+    <!-- Bootstrap 5, FontAwesome & Google Fonts -->
+    <meta
+      content="width=device-width, initial-scale=1.0, shrink-to-fit=no"
+      name="viewport"
+    />
+    <link
+      rel="icon"
+      href="images/logo3.png"
+      type="image/x-icon"
+    />
+
+    <!-- Fonts and icons -->
+    <script src="assets/js/plugin/webfont/webfont.min.js"></script>
+    <script>
+      WebFont.load({
+        google: { families: ["Public Sans:300,400,500,600,700"] },
+        custom: {
+          families: [
+            "Font Awesome 5 Solid",
+            "Font Awesome 5 Regular",
+            "Font Awesome 5 Brands",
+            "simple-line-icons",
+          ],
+          urls: ["assets/css/fonts.min.css"],
+        },
+        active: function () {
+          sessionStorage.fonts = true;
+        },
+      });
+    </script>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/plugins.min.css" />
+
+    <!-- CSS Just for demo purpose, don't include it in your project -->
+    <link rel="stylesheet" href="assets/css/demo.css" />
+    <!-- Style personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Barre Administrative Supérieure -->
+    <div class="signature-bar text-center py-2 px-3 m-0 container-fluid overflow-hidden">
+        <div class="row align-items-center g-2">
+            <div class="col-12 small tracking-wider fw-bold">
+                <i class="fas fa-user-graduate me-2 text-gold"></i> "EXCELLENCE – DISCIPLINE – RÉUSSITE" | 
+                <span class="badge bg-gold text-dark ms-1">CHÔMAGE ZÉRO</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Principale -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top m-0 p-3 container-fluid">
+        <div class="container-fluid px-lg-5">
+            <a class="navbar-brand fw-bold text-white d-flex align-items-center" href="index.html">
+                <span class="fs-4 me-2"><i class="fas fa-graduation-cap"></i></span> In. S. P. N. Mad
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center text-uppercase">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formations.html">Formations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="membres.html">Membres</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reglements.html">Règlements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="partenaires.html">Partenaires</a></li>
+                    <li class="nav-item"><a class="nav-link" href="apropos.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <!-- Bouton Switch Mode Sombre Moderne -->
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section avec mise en page asymétrique -->
+    <header class="hero-section text-center d-flex align-items-center container-fluid m-0">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row justify-content-center">
+                <div class="col-xl-10">
+                    <h1 class="display-4 fw-extrabold mb-3 text-gold text-uppercase tracking-tight">
+                        Institut Supérieur Privé Novateur de Madagascar
+                    </h1>
+                    <p class="lead fs-3 mb-4 fw-light text-white-50">
+                        Université Internationale Professionnalisante &bull; Antsiranana - 201
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+                        <a href="formations.html" class="btn btn-warning btn-lg px-4 py-3 fw-bold shadow-sm">
+                            <i class="fas fa-book-open me-2"></i>Découvrir nos formations
+                        </a>
+                        <a href="admission.html" class="btn btn-outline-light btn-lg px-4 py-3 fw-medium">
+                            <i class="fas fa-edit me-2"></i>S'inscrire maintenant
+                        </a>
+                    </div>
+                    <br>
+                    <!-- COMPOSANT INTERACTIF : Système de Mentions J'aime -->
+                    <div class="d-inline-flex align-items-center bg-dark-smooth rounded-pill p-2 px-3 border border-secondary shadow-sm">
+                        <button id="like-button" class="btn btn-link p-0 text-decoration-none d-flex align-items-center text-white border-0" style="outline: none; transition: transform 0.2s ease;">
+                            <i id="like-icon" class="fas fa-regular fa-heart text-red fs-4 me-2"></i>
+                            <span class="small fw-semibold me-2">Soutenir l'institut :</span>
+                        </button>
+                        <span id="like-counter" class="badge bg-gold text-dark fw-bold rounded-pill px-3 py-2 small">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Présentation, Mission, Objectifs (Conteneur fluide anti-débordement) -->
+    <section class="py-5 container-fluid px-4 px-md-5 overflow-hidden">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <div class="pe-lg-3">
+                    <h2 class="text-primary-blue fw-bold display-6 mb-3 position-relative pb-2">
+                        Notre Établissement
+                    </h2>
+                    <p class="fs-5 text-muted mb-4">
+                        L'In.S.P.N. Mad forme l'élite professionnelle avec des cursus calqués sur les exigences du marché du travail contemporain.
+                    </p>
+                    <div class="card border-0 bg-element p-4 rounded-4 mb-3">
+                        <h3 class="h5 text-red fw-bold mb-2">
+                            <i class="fas fa-bullseye me-2"></i>Objectif Général
+                        </h3>
+                        <p class="mb-0 text-muted">
+                            Former des professionnels compétents, responsables et directement opérationnels capables de répondre aux mutations économiques nationales et internationales.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="p-4 p-md-5 bg-surface rounded-4 border-start border-5 border-gold shadow-md">
+                    <h3 class="h3 text-primary-blue fw-bold mb-4">
+                        <i class="fas fa-rocket me-2 text-bordeaux"></i>Notre Mission
+                    </h3>
+                    <ul class="list-group list-group-flush bg-transparent">
+                        <li class="list-group-item bg-transparent border-0 px-0 py-3 d-flex align-items-start">
+                            <i class="fas fa-circle-check text-green fs-4 me-3 mt-1"></i>
+                            <div><strong class="text-primary-blue d-block">Formation de qualité</strong> Ingénierie pédagogique moderne et corps enseignant émérite.</div>
+                        </li>
+                        <li class="list-group-item bg-transparent border-0 px-0 py-3 d-flex align-items-start">
+                            <i class="fas fa-circle-check text-green fs-4 me-3 mt-1"></i>
+                            <div><strong class="text-primary-blue d-block">Compétences accrues</strong> Développement d’expertises techniques et d'aptitudes managériales.</div>
+                        </li>
+                        <li class="list-group-item bg-transparent border-0 px-0 py-3 d-flex align-items-start">
+                            <i class="fas fa-circle-check text-green fs-4 me-3 mt-1"></i>
+                            <div><strong class="text-primary-blue d-block">Esprit d'entreprise</strong> Accompagnement rigoureux de l'étudiant vers l'auto-emploi.</div>
+                        </li>
+                        <li class="list-group-item bg-transparent border-0 px-0 py-3 d-flex align-items-start">
+                            <i class="fas fa-circle-check text-green fs-4 me-3 mt-1"></i>
+                            <div><strong class="text-primary-blue d-block">Insertion Express</strong> Un réseau solide pour concrétiser le "Chômage Zéro".</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistiques Dynamiques -->
+    <section class="stats-section bg-primary-blue text-white py-5 my-5 mx-3 mx-md-5 container-fluid-override overflow-hidden">
+        <div class="container-fluid px-4">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gold counter" data-target="200">0</div>
+                    <p class="text-uppercase tracking-wider small fw-medium mt-2">Étudiants Actifs</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gold counter" data-target="500">0</div>
+                    <p class="text-uppercase tracking-wider small fw-medium mt-2">Alumni Diplômés</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gold counter" data-target="30">0</div>
+                    <p class="text-uppercase tracking-wider small fw-medium mt-2">Enseignants</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="display-4 fw-bold text-gold counter" data-target="7">0</div>
+                    <p class="text-uppercase tracking-wider small fw-medium mt-2">Partenaires</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Présentation & Points Forts (Asymétrique) -->
+    <section class="py-5 container-fluid px-4 px-md-5 overflow-hidden">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h2 class="text-primary-blue fw-bold display-6 mb-3">Pourquoi choisir l'In.S.P.N. Mad ?</h2>
+                <p class="text-muted small lh-lg mb-4">
+                    Notre institut combine une rigueur académique stricte avec des outils technologiques modernes pour offrir aux étudiants un environnement d'apprentissage hautement qualitatif. Nos diplômes sont homologués et reconnus par l'État, assurant une passerelle directe vers le marché de l'emploi.
+                </p>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="p-3 bg-element rounded-3">
+                            <h3 class="h6 fw-bold text-main mb-1"><i class="fas fa-shield-alt text-gold me-2"></i>Agréments d'État</h3>
+                            <p class="small text-muted mb-0">Habilitations officielles garantissant la validité internationale de votre cursus.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="p-3 bg-element rounded-3">
+                            <h3 class="h6 fw-bold text-main mb-1"><i class="fas fa-briefcase text-green me-2"></i>Insertion Garantie</h3>
+                            <p class="small text-muted mb-0">Partenariats actifs avec les plus grandes entreprises et suivi de stage rigoureux.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-5 offset-lg-1">
+                <div class="p-4 bg-surface rounded-4 border-start border-5 border-bordeaux shadow-sm">
+                    <h4 class="h5 text-bordeaux fw-bold mb-3"><i class="fas fa-bullhorn me-2"></i>Actualités de la Rentrée</h4>
+                    <p class="small text-muted mb-3">Les inscriptions pour la nouvelle promotion sont officiellement ouvertes. Les places sont limitées par filière pour garantir un encadrement personnalisé de haut niveau.</p>
+                    <div class="bg-element p-3 rounded-3 mb-3">
+                        <span class="d-block small fw-bold text-main">Dernier délai de dépôt des dossiers :</span>
+                        <span class="small text-muted">Consultez le calendrier auprès du secrétariat.</span>
+                    </div>
+                    <a href="admission.html" class="link-bordeaux small fw-bold text-uppercase text-decoration-none">Voir les pièces à fournir <i class="fas fa-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentions Académiques -->
+    <section class="py-5 container-fluid px-4 px-md-5 overflow-hidden">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary-blue display-6">Nos Mentions Spécialisées</h2>
+            <p class="text-muted fs-5">Filières d'excellence validées par l'État pour garantir votre avenir</p>
+            <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
+                <span class="badge bg-primary-blue px-3 py-2 rounded-pill">DTS</span>
+                <span class="badge bg-gold text-dark px-3 py-2 rounded-pill">Licence Professionnelle</span>
+                <span class="badge bg-bordeaux px-3 py-2 rounded-pill">Master</span>
+            </div>
+        </div>
+        <div class="row g-4">
+            <!-- Mention 1 -->
+            <div class="col-sm-6 col-xl-3">
+                <div class="card custom-card h-100 border-0 shadow-sm">
+                    <img src="images/cat1.png" class="card-img-top" alt="Droit">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-primary-blue">Droit</h5>
+                        <p class="card-text text-muted small flex-grow-1">Droit Public & Droit Privé. Maîtrisez les rouages de la justice et de l'administration d'entreprise.</p>
+                        <a href="formations.html" class="btn btn-sm btn-outline-primary mt-3 w-100 py-2">Voir les parcours</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Mention 2 -->
+            <div class="col-sm-6 col-xl-3">
+                <div class="card custom-card h-100 border-0 shadow-sm">
+                    <img src="images/cat2.png" class="card-img-top" alt="Gestion">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-primary-blue">Gestion</h5>
+                        <p class="card-text text-muted small flex-grow-1">Transit, Douane, Marketing International, Finance, Comptabilité, Banque et Microfinance.</p>
+                        <a href="formations.html" class="btn btn-sm btn-outline-primary mt-3 w-100 py-2">Voir les parcours</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Mention 3 -->
+            <div class="col-sm-6 col-xl-3">
+                <div class="card custom-card h-100 border-0 shadow-sm">
+                    <img src="images/cat3.png" class="card-img-top" alt="Agronomie">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-primary-blue">Sciences Agronomiques</h5>
+                        <p class="card-text text-muted small flex-grow-1">Agriculture durable, Production animale, Pêche, Aquaculture, Agroforesterie.</p>
+                        <a href="formations.html" class="btn btn-sm btn-outline-primary mt-3 w-100 py-2">Voir les parcours</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Mention 4 -->
+            <div class="col-sm-6 col-xl-3">
+                <div class="card custom-card h-100 border-0 shadow-sm">
+                    <img src="images/cat4.png" class="card-img-top" alt="Tourisme">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-primary-blue">Tourisme & Hôtellerie</h5>
+                        <p class="card-text text-muted small flex-grow-1">Management hôtelier, Restauration haut de gamme, Gestion des agences de voyages.</p>
+                        <a href="formations.html" class="btn btn-sm btn-outline-primary mt-3 w-100 py-2">Voir les parcours</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bouton de Retour En Haut Dynamique -->
+    <button type="button" class="btn shadow-lg" id="btn-back-to-top" title="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Footer Flamboyant, Moderne et Unifié -->
+    <footer class="bg-dark text-white pt-5 pb-3 container-fluid m-0">
+        <div class="container-fluid px-4 px-md-5">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold text-gold text-uppercase mb-3">In.S.P.N. Mad</h5>
+                    <p class="small text-white-50">
+                        Institut Supérieur Privé Novateur de Madagascar. Établissement de référence internationale pour le développement des hauts potentiels.
+                    </p>
+                    <div class="d-flex gap-2 mt-3">
+                        <a href="https://www.facebook.com/Inspnmad Antsiranana" class="btn btn-sm btn-outline-light rounded-circle" style="width:36px; height:36px;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/261322555685" class="btn btn-sm btn-outline-light rounded-circle" style="width:36px; height:36px;"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <h5 class="fw-bold text-gold text-uppercase mb-3">Agréments de l'État</h5>
+                    <ul class="list-unstyled small text-white-50 lh-lg">
+                        <li><i class="fas fa-file-contract text-gold me-2"></i>N°49082/09 MESUPRES</li>
+                        <li><i class="fas fa-file-contract text-gold me-2"></i>N°036/10 CNEAT/MINFOPLS</li>
+                        <li><i class="fas fa-file-contract text-gold me-2"></i>N°4716/05 MENRES</li>
+                    </ul>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <h5 class="fw-bold text-gold text-uppercase mb-3">Campus Central</h5>
+                    <p class="small text-white-50 mb-1">
+                        <i class="fas fa-map-marker-alt text-red me-2"></i>Rue Château d'Eau Lot 08, Antsiranana, Madagascar
+                    </p>
+                    <p class="small text-white-50 mb-1">
+                        <i class="fas fa-phone me-2 text-green"></i>+261 32 25 556 85 / +261 32 17 062 29
+                    </p>
+                    <p class="small text-white-50">
+                        <i class="fas fa-envelope me-2 text-primary-blue"></i>admin.inspnmad@gmail.com
+                    </p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center small text-white-50">
+                &copy; 2026 In.S.P.N. Mad &bull; Tous droits réservés. Conçu pour l'excellence.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Intégrations JS de Bootstrap et du contrôleur local -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const likeButton = document.getElementById("like-button");
+            const likeIcon = document.getElementById("like-icon");
+            const likeCounter = document.getElementById("like-counter");
+
+            // Initialisation d'une valeur de base fictive si le compteur est vide pour faire plus réaliste
+            if (!localStorage.getItem("inspn_likes")) {
+                localStorage.setItem("inspn_likes", "342"); 
+            }
+
+            // Récupération et affichage de la valeur stockée
+            let currentLikes = parseInt(localStorage.getItem("inspn_likes"));
+            likeCounter.textContent = currentLikes;
+
+            // Vérification si l'utilisateur a déjà cliqué durant sa session
+            if (sessionStorage.getItem("has_liked")) {
+                likeIcon.classList.remove("fa-regular");
+                likeIcon.classList.add("fa-solid");
+                likeButton.style.pointerEvents = "none"; // Désactive le clic répété
+            }
+
+            // Gestionnaire de clic
+            likeButton.addEventListener("click", function(e) {
+                e.preventDefault();
+                
+                if (!sessionStorage.getItem("has_liked")) {
+                    currentLikes += 1;
+                    localStorage.setItem("inspn_likes", currentLikes);
+                    likeCounter.textContent = currentLikes;
+                    
+                    // Transformation visuelle de l'icône (cœur plein)
+                    likeIcon.classList.remove("fa-regular");
+                    likeIcon.classList.add("fa-solid");
+                    
+                    // Enregistrement de l'action pour empêcher le spam
+                    sessionStorage.setItem("has_liked", "true");
+                    likeButton.style.pointerEvents = "none";
+                    
+                    // Effet visuel d'animation léger
+                    likeButton.style.transform = "scale(1.2)";
+                    setTimeout(() => {
+                        likeButton.style.transform = "scale(1)";
+                    }, 200);
+                }
+            });
+        });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
